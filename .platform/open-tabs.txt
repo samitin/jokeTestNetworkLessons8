@@ -1,0 +1,6 @@
+#v2
+3
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/core_ui/BaseFragment.kt	224	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/build.gradle.kts	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/build.gradle.kts	20	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/settings.gradle.kts	563	0	text
