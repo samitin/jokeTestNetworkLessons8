@@ -1,6 +1,17 @@
 #v2
-3
+14
 /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/core_ui/BaseFragment.kt	224	0	text
 /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/build.gradle.kts	0	0	text
 /storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/build.gradle.kts	20	0	text
-/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/settings.gradle.kts	563	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/settings.gradle.kts	563	7	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/data/CacheDataSource.kt	193	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/data/CloudDataSource.kt	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/data/JokeDtoToLoadResultMapper.kt	54	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/domain/data/LoadResult.kt	148	3	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/domain/LoadResultToJokeResult.kt	275	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/data/BaseJokeRepository.kt	562	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/history/HistoryFragment.kt	193	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/res/layout/fragment_history.xml	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/history/HistoryViewModel.kt	120	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/presentation/JokeViewModel.kt	0	23	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/jokeTestNetworkLessons8/app/src/main/java/com/example/joketestnetworklessons8/joke/ui/BaseSaveAndRestoreJokeUiState.kt	0	0	text
