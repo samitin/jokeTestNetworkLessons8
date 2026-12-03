@@ -1,34 +1,22 @@
 package com.example.joketestnetworklessons8.joke.data.cloud
 
 import com.example.joketestnetworklessons8.core.error.HandleError
-import com.example.joketestnetworklessons8.joke.data.CloudDataSource
-import com.example.joketestnetworklessons8.joke.domain.data.LoadResult
-import retrofit2.Call
-import retrofit2.Callback
-import retrofit2.Response
+import com.example.joketestnetworklessons8.core.JokeCloudDataSource
+import com.example.joketestnetworklessons8.joke.data.JokeData
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 class BaseCloudDataSource (
     private val service: JokeService,
-    private val mapper: JokeDto.Mapper,
+    private val mapper: JokeDto.Mapper<JokeData>,
     private val handleError: HandleError
-): CloudDataSource {
+): JokeCloudDataSource {
 
-    constructor(mapper: JokeDto.Mapper,
-                handleError: HandleError) : this(
-        Retrofit.Builder()
-            .baseUrl("https://v2.jokeapi.dev")
-            .addConverterFactory(GsonConverterFactory.create())
-            .build().create(JokeService::class.java),
-        mapper,
-        handleError
-    )
-    override fun getJoke(): LoadResult {
+    override suspend fun getJoke(): JokeData {
         try {
-            val data = service.getJoke().execute()
-            val listJokeDto = data.body()!!
-            return listJokeDto.map(mapper)
+            val data = service.getJoke()
+            val jokeDto: JokeDto = data.body()!!
+            return jokeDto.map(mapper)
         }catch (e : Exception){
             throw handleError.handle(e)
         }

@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("com.google.devtools.ksp")
 }
 
 android {
@@ -37,8 +38,20 @@ android {
 }
 
 dependencies {
+
+    implementation("androidx.room:room-runtime:2.8.5")
+    implementation("androidx.room:room-ktx:2.8.5")
+
+    // Было: kapt("androidx.room:room-compiler:2.8.5")
+    // Стало:
+    ksp("androidx.room:room-compiler:2.8.5")
+
+
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
     implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:5.5.1")
+    implementation("com.squareup.retrofit2:converter-scalars:3.0.0")
+
    // implementation("com.google.code.gson:gson:2.13.1")
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.appcompat)

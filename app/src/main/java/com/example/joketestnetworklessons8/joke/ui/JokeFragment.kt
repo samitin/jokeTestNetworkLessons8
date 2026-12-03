@@ -36,6 +36,9 @@ class JokeFragment : BaseFragment<JokeViewModel, FragmentJokeBinding>() {
         val restoreState = BaseSaveAndRestoreJokeUiState(savedInstanceState)
        viewModel.init(restoreState)
 
+        binding.buttonShowHistory.setOnClickListener {
+            viewModel.showHistory()
+        }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

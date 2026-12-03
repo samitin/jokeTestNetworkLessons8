@@ -1,8 +1,10 @@
 package com.example.joketestnetworklessons8.core
 
+import com.example.joketestnetworklessons8.app.moduls.HistoryModule
 import com.example.joketestnetworklessons8.app.moduls.JokeModule
 import com.example.joketestnetworklessons8.joke.presentation.JokeViewModel
 import com.example.joketestnetworklessons8.app.moduls.MainModule
+import com.example.joketestnetworklessons8.history.presentation.HistoryViewModel
 import com.example.joketestnetworklessons8.main.MainViewModel
 
 interface ProvideViewModel {
@@ -14,6 +16,7 @@ interface ProvideViewModel {
             when(clasz){
                 MainViewModel::class.java -> MainModule(core).viewModel()
                 JokeViewModel::class.java -> JokeModule(core).viewModel()
+                HistoryViewModel::class.java -> HistoryModule(core).viewModel()
                 else -> IllegalStateException()
             } as T
 

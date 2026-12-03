@@ -4,7 +4,9 @@ import com.example.joketestnetworklessons8.core.HandleDeath
 import com.example.joketestnetworklessons8.core.MyViewModel
 import com.example.joketestnetworklessons8.core.RunAsync
 import com.example.joketestnetworklessons8.core.UiObserver
+import com.example.joketestnetworklessons8.history.ui.HistoryScreen
 import com.example.joketestnetworklessons8.joke.domain.JokeInteractor
+import com.example.joketestnetworklessons8.main.Navigation
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -12,7 +14,9 @@ import kotlinx.coroutines.SupervisorJob
 interface JokeViewModel : MyViewModel<JokeUiState>, SaveJokeUiState, Observed{
     fun nextJoke()
     fun init(restoreState : SaveAndRestoreJokeUiState.Restore)
+    fun showHistory()
     class Base(
+        private val navigation: Navigation.Update,
         private val handleDeath: HandleDeath,
         private val observable: JokeObservable,
         private val interactor: JokeInteractor,
@@ -33,6 +37,10 @@ interface JokeViewModel : MyViewModel<JokeUiState>, SaveJokeUiState, Observed{
                     uiState.restoreAfterDeath(observable)
                 }
             }
+        }
+
+        override fun showHistory() {
+            navigation.update(HistoryScreen())
         }
 
         override fun observed() = observable.clear()
